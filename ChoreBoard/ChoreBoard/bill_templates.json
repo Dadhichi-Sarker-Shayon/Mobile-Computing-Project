@@ -1,0 +1,9 @@
+[
+  { "id": 1, "title": "Electricity Bill", "category": "Electricity", "typicalAmount": 1800, "dueDay": 10 },
+  { "id": 2, "title": "Gas Bill", "category": "Gas", "typicalAmount": 1080, "dueDay": 15 },
+  { "id": 3, "title": "Water Bill", "category": "Water", "typicalAmount": 400, "dueDay": 15 },
+  { "id": 4, "title": "Wi-Fi / Internet", "category": "Internet", "typicalAmount": 1000, "dueDay": 5 },
+  { "id": 5, "title": "House Rent", "category": "Rent", "typicalAmount": 12000, "dueDay": 1 },
+  { "id": 6, "title": "Drinking Water Jar", "category": "Groceries", "typicalAmount": 300, "dueDay": 20 },
+  { "id": 7, "title": "Bua / Maid Salary", "category": "Other", "typicalAmount": 2000, "dueDay": 1 }
+]
