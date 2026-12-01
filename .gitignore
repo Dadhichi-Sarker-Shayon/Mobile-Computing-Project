@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Firebase config (add your own from the Firebase console)
+GoogleService-Info.plist
+
+# Editor / tool folders
+.gemini/
+.agents/
+.vscode/
+.idea/
